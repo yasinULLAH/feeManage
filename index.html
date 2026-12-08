@@ -576,7 +576,8 @@
       }
     }
   </style>
-<link href="manifest.json" rel="manifest"/><link href="favicon.ico" rel="icon" type="image/x-icon"/></head>
+<link href="manifest.json" rel="manifest"/><link href="favicon.ico" rel="icon" type="image/x-icon"/><link rel="apple-touch-icon" href="./apple-touch-icon.png">
+</head>
 <body class="h-full flex flex-col selection:bg-blue-600 selection:text-white">
 <div class="hidden bg-amber-600 text-white px-4 py-2.5 text-xs sm:text-sm font-medium flex flex-wrap items-center justify-between gap-2 shadow-md z-50 no-print" id="tenant-expiry-banner">
 <div class="flex items-center gap-2">
@@ -4717,5 +4718,5 @@ Route: <code class="font-mono text-amber-300" id="virtual-route-display">/dashbo
       window.AppController.boot();
     });
   </script>
-<script src="./pwa-register.js" type="module"></script></body>
+<script src="./pwa-register.js" defer></script></body>
 </html>
